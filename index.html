@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joe Mark Mayantao | Portfolio</title>
+    
+    <!-- Leaflet CSS & JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Floating Side Navigation -->
+    <nav class="side-nav">
+        <a href="#hero" class="active" title="Home">H</a>
+        <a href="#about" title="About">A</a>
+        <a href="#skills" title="Skills">S</a>
+        <a href="#portfolio" title="Projects">P</a>
+        <a href="#map" title="Locations">L</a>
+        <a href="#contact" title="Contact">C</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-container">
+            
+            <!-- Left Side: Text -->
+            <div class="hero-text-content">
+                <span class="badge">PORTFOLIO</span>
+                <h1 class="hero-title">Hi, I'm <br><span class="highlight">Joe Mark Mayantao</span></h1>
+                <p class="hero-text">
+                    I am currently a student exploring opportunities in technology and creative problem-solving.
+                    This portfolio showcases my projects, skills, and learning journey as I continue to grow professionally.
+                </p>
+                <a href="#portfolio" class="cta-btn">Explore My Work</a>
+            </div>
+
+            <!-- Right Side: Profile Photo -->
+            <div class="hero-image-content">
+                <div class="profile-wrapper">
+                    <img src="Mayantao.jpg" alt="Joe Mark Mayantao" class="profile-img" onerror="this.src='https://via.placeholder.com/350/1e293b/2dd4bf?text=Your+Photo'">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section id="about" class="section">
+        <h2 class="section-heading"><span>01.</span> About & Education</h2>
+        
+        <div class="about-grid">
+            <!-- Left: About Text & Awards -->
+            <div class="about-text">
+                <h3>About Me</h3>
+                <ul>
+                    <li>I am someone who enjoys exploring technology, design, and new ideas.</li>
+                    <li>I like creating simple projects that allow me to learn, improve, and express my creativity.</li>
+                    <li>I believe every small step matters, and I continue to grow through practice, patience, and curiosity.</li>
+                </ul>
+
+                <h3 style="margin-top: 30px;">Awards</h3>
+                <div class="awards-list">
+                    <span class="award-tag">🏆 Senior High - With High Honors</span>
+                    <span class="award-tag">🎨 Senior High - Best in Visual Arts</span>
+                    <span class="award-tag">🏆 Junior High - With High Honors</span>
+                </div>
+            </div>
+
+            <!-- Right: Education Timeline -->
+            <div class="education-timeline">
+                <div class="edu-item">
+                    <h4>Bachelors of Science in Information Technology</h4>
+                    <p>Northern Bukidnon State College</p>
+                    <span class="year">Present</span>
+                </div>
+                <div class="edu-item">
+                    <h4>Senior High School</h4>
+                    <p>San Vicente National High School</p>
+                    <span class="year">2023-2024</span>
+                </div>
+                <div class="edu-item">
+                    <h4>Junior High School</h4>
+                    <p>San Vicente National High School</p>
+                    <span class="year">2020 - 2021</span>
+                </div>
+                <div class="edu-item">
+                    <h4>Elementary</h4>
+                    <p>San Vicente Elementary School</p>
+                    <span class="year">2016 - 2017</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-heading"><span>02.</span> Skills & Tools</h2>
+        
+        <div class="skills-grid">
+            <!-- Programming -->
+            <div class="skill-group">
+                <h3>Programming</h3>
+                <div class="skill-item">
+                    <div class="skill-info"><span>HTML</span><span>70%</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 70%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>CSS</span><span>65%</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>JavaScript</span><span>40%</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 40%;"></div></div>
+                </div>    
+            </div>
+
+            <!-- Tools -->
+            <div class="skill-group">
+                <h3>Tools / Others</h3>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Canva</span><span>80%</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Capcut</span><span>60%</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 60%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>IbisPaint X</span><span>90%</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-info"><span>Figma</span><span>40%</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 40%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Projects Section -->
+    <section id="portfolio" class="section">
+        <h2 class="section-heading"><span>03.</span> Portfolio</h2>
+        
+        <div class="project-grid">
+            
+            <!-- Activity 1 -->
+            <div class="project-card">
+                <span class="num">01</span>
+                <h3>Activity 1</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 2 -->
+            <div class="project-card">
+                <span class="num">02</span>
+                <h3>Activity 2</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity2.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 3 -->
+            <div class="project-card">
+                <span class="num">03</span>
+                <h3>Activity 3</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity3/activity3.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 4 -->
+            <div class="project-card">
+                <span class="num">04</span>
+                <h3>Activity 4</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity4/activity4.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 5 -->
+            <div class="project-card">
+                <span class="num">5</span>
+                <h3>5</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity5.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 6 -->
+            <div class="project-card">
+                <span class="num">06</span>
+                <h3>Activity 6</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity6.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 7 -->
+            <div class="project-card">
+                <span class="num">06</span>
+                <h3>Activity 7</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity7/activity7.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 8 -->
+            <div class="project-card">
+                <span class="num">8</span>
+                <h3>Activity 8</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity8/activity8.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 9 -->
+            <div class="project-card">
+                <span class="num">09</span>
+                <h3>Activity 9</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity9/activity9.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 10 -->
+            <div class="project-card">
+                <span class="num">10</span>
+                <h3>Activity 10</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity10.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 11 -->
+            <div class="project-card">
+                <span class="num">11</span>
+                <h3>Activity 11</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity11/activity11.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 12 -->
+            <div class="project-card">
+                <span class="num">12</span>
+                <h3>Activity 12</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity12/activity12.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+
+            <!-- Activity 13 -->
+            <div class="project-card">
+                <span class="num">13</span>
+                <h3>Activity 13</h3>
+                <p></p>
+                <a href="https://mayantao.vercel.app/activity13/activity13.html" target="_blank" class="view-btn">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Map Section -->
+    <section id="map" class="section">
+        <h2 class="section-heading"><span>04.</span> Locations</h2>
+        <p class="section-subtext">A map featuring 10 key locations in Manolo Fortich, including my school, home, and essential landmarks.</p>
+        
+        <div class="map-wrapper">
+            <div id="portfolio-map"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <h2 class="contact-title">Have a project in mind or just want to chat?</h2>
+        <p>Feel free to reach out!</p>
+        <div class="socials">
+            <a href="#" class="social-btn">Find Me Here</a>
+            <a href="#" class="social-btn">You can also find me on:</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Joe Mark Mayantao. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
